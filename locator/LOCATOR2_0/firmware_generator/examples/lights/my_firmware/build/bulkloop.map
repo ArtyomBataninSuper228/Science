@@ -1,0 +1,921 @@
+ASxxxx Linker V05.50.4-SDLD,  page 1.
+Hexadecimal  [32-Bits]
+
+Area                                    Addr        Size        Decimal Bytes (Attributes)
+--------------------------------        ----        ----        ------- ----- ------------
+CABS                                00000000    00000000 =           0. bytes (ABS,CON,CODE)
+
+         Value  Global                             Global Defined In Module
+         -----  --------------------------------   ------------------------
+C:   00000000  l_CABS                          
+C:   00000000  l_GSINIT1                       
+C:   00000000  l_GSINIT5                       
+C:   00000000  l_IABS                          
+C:   00000000  l_PSEG                          
+C:   00000000  l_REG_BANK_2                    
+C:   00000000  l_REG_BANK_3                    
+C:   00000000  l_RSEG                          
+C:   00000000  l_RSEG0                         
+C:   00000000  l_RSEG1                         
+C:   00000000  l_XABS                          
+C:   00000000  l_XSEG                          
+C:   00000000  l__CODE                         
+C:   00000000  s_BSEG                          
+C:   00000000  s_CABS                          
+C:   00000000  s_DSEG                          
+C:   00000000  s_HOME                          
+C:   00000000  s_IABS                          
+C:   00000000  s_REG_BANK_0                    
+C:   00000000  s_RSEG                          
+C:   00000000  s_RSEG0                         
+C:   00000000  s_RSEG1                         
+C:   00000000  s_XABS                          
+C:   00000001  l_BIT_BANK                      
+C:   00000001  l_BSEG_BYTES                    
+C:   00000002  l_XINIT                         
+C:   00000002  l_XISEG                         
+C:   00000003  l_GSFINAL                       
+C:   00000003  l_GSINIT0                       
+C:   00000004  l_OSEG                          
+C:   00000005  l_BSEG                          
+C:   00000006  l_ISEG                          
+C:   00000008  l_REG_BANK_0                    
+C:   00000008  l_REG_BANK_1                    
+C:   00000008  s_REG_BANK_1                    
+C:   0000000A  l_GSINIT2                       
+C:   00000010  s_REG_BANK_2                    
+C:   00000012  l_GSINIT                        
+C:   00000018  s_REG_BANK_3                    
+C:   00000020  s_BSEG_BYTES                    
+C:   00000020  s__CODE                         
+C:   00000021  s_BIT_BANK                      
+C:   00000022  l_GSINIT3                       
+C:   0000002A  l_GSINIT4                       
+C:   00000055  s_OSEG                          
+C:   00000059  s_ISEG                          
+C:   0000005F  s_SSEG                          
+C:   00000068  l_CONST                         
+C:   00000080  l_DSCR_AREA                     
+C:   00000080  l_DSEG                          
+ASxxxx Linker V05.50.4-SDLD,  page 2.
+Hexadecimal  [32-Bits]
+
+Area                                    Addr        Size        Decimal Bytes (Attributes)
+--------------------------------        ----        ----        ------- ----- ------------
+CABS                                00000000    00000000 =           0. bytes (ABS,CON,CODE)
+
+         Value  Global                             Global Defined In Module
+         -----  --------------------------------   ------------------------
+C:   000000A1  l_SSEG                          
+C:   000000B8  l_INT2JT                        
+C:   000000C8  l_HOME                          
+C:   000000C8  s_GSINIT0                       
+C:   000000CB  s_GSINIT1                       
+C:   000000CB  s_GSINIT2                       
+C:   000000D5  s_GSINIT3                       
+C:   000000F7  s_GSINIT4                       
+C:   00000100  l_IRAM                          
+C:   00000121  s_GSINIT                        
+C:   00000121  s_GSINIT5                       
+C:   00000133  s_GSFINAL                       
+C:   00000136  s_CSEG                          
+C:   000010C5  l_CSEG                          
+C:   000011FB  s_CONST                         
+C:   00001263  s_XINIT                         
+C:   00003C00  s_PSEG                          
+C:   00003C00  s_XISEG                         
+C:   00003C00  s_XSEG                          
+C:   00003E00  s_DSCR_AREA                     
+C:   00003F00  s_INT2JT                        
+
+ASxxxx Linker V05.50.4-SDLD,  page 3.
+Hexadecimal  [32-Bits]
+
+Area                                    Addr        Size        Decimal Bytes (Attributes)
+--------------------------------        ----        ----        ------- ----- ------------
+.  .ABS.                            00000000    00000000 =           0. bytes (ABS,CON)
+
+         Value  Global                             Global Defined In Module
+         -----  --------------------------------   ------------------------
+     00000000  .__.ABS.                           _bp
+     00000080  _IOA                               serial
+     00000080  _PA0                               serial
+     00000081  _PA1                               serial
+     00000081  _SP                                serial
+     00000082  _DPL                               serial
+     00000082  _PA2                               serial
+     00000083  _DPH                               serial
+     00000083  _PA3                               serial
+     00000084  _DPL1                              serial
+     00000084  _PA4                               serial
+     00000085  _DPH1                              serial
+     00000085  _PA5                               serial
+     00000086  _DPS                               serial
+     00000086  _PA6                               serial
+     00000087  _PA7                               serial
+     00000087  _PCON                              serial
+     00000088  _IT0                               serial
+     00000088  _TCON                              serial
+     00000089  _IE0                               serial
+     00000089  _TMOD                              serial
+     0000008A  _IT1                               serial
+     0000008A  _TL0                               serial
+     0000008B  _IE1                               serial
+     0000008B  _TL1                               serial
+     0000008C  _TH0                               serial
+     0000008C  _TR0                               serial
+     0000008D  _TF0                               serial
+     0000008D  _TH1                               serial
+     0000008E  _CKCON                             serial
+     0000008E  _TR1                               serial
+     0000008F  _TF1                               serial
+     00000090  _IOB                               serial
+     00000090  _PB0                               serial
+     00000091  _EXIF                              serial
+     00000091  _PB1                               serial
+     00000092  _PB2                               serial
+     00000092  __XPAGE                            serial
+     00000093  _PB3                               serial
+     00000094  _PB4                               serial
+     00000095  _PB5                               serial
+     00000096  _PB6                               serial
+     00000097  _PB7                               serial
+     00000098  _RI                                serial
+     00000098  _SCON0                             serial
+     00000099  _SBUF0                             serial
+     00000099  _TI                                serial
+     0000009A  _AUTOPTRH1                         serial
+     0000009A  _RB8                               serial
+     0000009B  _AUTOPTRL1                         serial
+ASxxxx Linker V05.50.4-SDLD,  page 4.
+Hexadecimal  [32-Bits]
+
+Area                                    Addr        Size        Decimal Bytes (Attributes)
+--------------------------------        ----        ----        ------- ----- ------------
+.  .ABS.                            00000000    00000000 =           0. bytes (ABS,CON)
+
+         Value  Global                             Global Defined In Module
+         -----  --------------------------------   ------------------------
+     0000009B  _TB8                               serial
+     0000009C  _REN                               serial
+     0000009D  _AUTOPTRH2                         serial
+     0000009D  _SM2                               serial
+     0000009E  _AUTOPTRL2                         serial
+     0000009E  _SM1                               serial
+     0000009F  _SM0                               serial
+     000000A0  _IOC                               serial
+     000000A0  _PC0                               serial
+     000000A1  _INT2CLR                           serial
+     000000A1  _PC1                               serial
+     000000A2  _INT4CLR                           serial
+     000000A2  _PC2                               serial
+     000000A3  _PC3                               serial
+     000000A4  _PC4                               serial
+     000000A5  _PC5                               serial
+     000000A6  _PC6                               serial
+     000000A7  _PC7                               serial
+     000000A8  _EX0                               serial
+     000000A8  _IE                                serial
+     000000A9  _ET0                               serial
+     000000AA  _EP2468STAT                        serial
+     000000AA  _EX1                               serial
+     000000AB  _EP24FIFOFLGS                      serial
+     000000AB  _ET1                               serial
+     000000AC  _EP68FIFOFLGS                      serial
+     000000AC  _ES0                               serial
+     000000AD  _ET2                               serial
+     000000AE  _ES1                               serial
+     000000AF  _AUTOPTRSETUP                      serial
+     000000AF  _EA                                serial
+     000000B0  _IOD                               serial
+     000000B0  _PD0                               serial
+     000000B1  _IOE                               serial
+     000000B1  _PD1                               serial
+     000000B2  _OEA                               serial
+     000000B2  _PD2                               serial
+     000000B3  _OEB                               serial
+     000000B3  _PD3                               serial
+     000000B4  _OEC                               serial
+     000000B4  _PD4                               serial
+     000000B5  _OED                               serial
+     000000B5  _PD5                               serial
+     000000B6  _OEE                               serial
+     000000B6  _PD6                               serial
+     000000B7  _PD7                               serial
+     000000B8  _IP                                serial
+     000000B8  _PX0                               serial
+     000000B9  _PT0                               serial
+     000000BA  _EP01STAT                          serial
+     000000BA  _PX1                               serial
+ASxxxx Linker V05.50.4-SDLD,  page 5.
+Hexadecimal  [32-Bits]
+
+Area                                    Addr        Size        Decimal Bytes (Attributes)
+--------------------------------        ----        ----        ------- ----- ------------
+.  .ABS.                            00000000    00000000 =           0. bytes (ABS,CON)
+
+         Value  Global                             Global Defined In Module
+         -----  --------------------------------   ------------------------
+     000000BB  _GPIFTRIG                          serial
+     000000BB  _PT1                               serial
+     000000BC  _PS0                               serial
+     000000BD  _GPIFSGLDATH                       serial
+     000000BD  _PT2                               serial
+     000000BE  _GPIFSGLDATLX                      serial
+     000000BE  _PS1                               serial
+     000000BF  _GPIFSGLDATLNOX                    serial
+     000000C0  _RI1                               serial
+     000000C0  _SCON1                             serial
+     000000C1  _SBUF1                             serial
+     000000C1  _TI1                               serial
+     000000C2  _RB81                              serial
+     000000C3  _TB81                              serial
+     000000C4  _REN1                              serial
+     000000C5  _SM21                              serial
+     000000C6  _SM11                              serial
+     000000C7  _SM01                              serial
+     000000C8  _CP_RL2                            serial
+     000000C8  _T2CON                             serial
+     000000C9  _C_T2                              serial
+     000000CA  _RCAP2L                            serial
+     000000CA  _TR2                               serial
+     000000CB  _EXEN2                             serial
+     000000CB  _RCAP2H                            serial
+     000000CC  _TCLK                              serial
+     000000CC  _TL2                               serial
+     000000CD  _RCLK                              serial
+     000000CD  _TH2                               serial
+     000000CE  _EXF2                              serial
+     000000CF  _TF2                               serial
+     000000D0  _P                                 serial
+     000000D0  _PSW                               serial
+     000000D1  _FL                                serial
+     000000D2  _OV                                serial
+     000000D3  _RS0                               serial
+     000000D4  _RS1                               serial
+     000000D5  _F0                                serial
+     000000D6  _AC                                serial
+     000000D7  _CY                                serial
+     000000D8  _EICON                             serial
+     000000DB  _INT6                              serial
+     000000DC  _RESI                              serial
+     000000DD  _ERESI                             serial
+     000000DF  _SMOD1                             serial
+     000000E0  _ACC                               serial
+     000000E8  _EIE                               serial
+     000000E8  _EUSB                              serial
+     000000E9  _EI2C                              serial
+     000000EA  _EIEX4                             serial
+     000000EB  _EIEX5                             serial
+ASxxxx Linker V05.50.4-SDLD,  page 6.
+Hexadecimal  [32-Bits]
+
+Area                                    Addr        Size        Decimal Bytes (Attributes)
+--------------------------------        ----        ----        ------- ----- ------------
+.  .ABS.                            00000000    00000000 =           0. bytes (ABS,CON)
+
+         Value  Global                             Global Defined In Module
+         -----  --------------------------------   ------------------------
+     000000EC  _EIEX6                             serial
+     000000F0  _B                                 serial
+     000000F5  _B_5                               _gptrget
+     000000F6  _B_6                               _gptrget
+     000000F7  _B_7                               _gptrget
+     000000F8  _EIP                               serial
+     000000F8  _PUSB                              serial
+     000000F9  _PI2C                              serial
+     000000FA  _EIPX4                             serial
+     000000FB  _EIPX5                             serial
+     000000FC  _EIPX6                             serial
+     00008000  _D2OFF                             bulkloop
+     00008800  _D2ON                              bulkloop
+     00009000  _D3OFF                             bulkloop
+     00009800  _D3ON                              bulkloop
+     0000A000  _D4OFF                             bulkloop
+     0000A800  _D4ON                              bulkloop
+     0000B000  _D5OFF                             bulkloop
+     0000B800  _D5ON                              bulkloop
+     0000E400  _GPIF_WAVE_DATA                    serial
+     0000E480  _RES_WAVEDATA_END                  serial
+     0000E507  _UNIQID0                           serial
+     0000E508  _UNIQID1                           serial
+     0000E509  _UNIQID2                           serial
+     0000E50A  _UNIQID3                           serial
+     0000E50B  _UNIQID4                           serial
+     0000E50C  _UNIQID5                           serial
+     0000E50D  _GPCR2                             serial
+     0000E600  _CPUCS                             serial
+     0000E601  _IFCONFIG                          serial
+     0000E602  _PINFLAGSAB                        serial
+     0000E603  _PINFLAGSCD                        serial
+     0000E604  _FIFORESET                         serial
+     0000E605  _BREAKPT                           serial
+     0000E606  _BPADDRH                           serial
+     0000E607  _BPADDRL                           serial
+     0000E608  _UART230                           serial
+     0000E609  _FIFOPINPOLAR                      serial
+     0000E60A  _REVID                             serial
+     0000E60B  _REVCTL                            serial
+     0000E60C  _GPIFHOLDAMOUNT                    serial
+     0000E610  _EP1OUTCFG                         serial
+     0000E611  _EP1INCFG                          serial
+     0000E612  _EP2CFG                            serial
+     0000E613  _EP4CFG                            serial
+     0000E614  _EP6CFG                            serial
+     0000E615  _EP8CFG                            serial
+     0000E618  _EP2FIFOCFG                        serial
+     0000E619  _EP4FIFOCFG                        serial
+     0000E61A  _EP6FIFOCFG                        serial
+     0000E61B  _EP8FIFOCFG                        serial
+ASxxxx Linker V05.50.4-SDLD,  page 7.
+Hexadecimal  [32-Bits]
+
+Area                                    Addr        Size        Decimal Bytes (Attributes)
+--------------------------------        ----        ----        ------- ----- ------------
+.  .ABS.                            00000000    00000000 =           0. bytes (ABS,CON)
+
+         Value  Global                             Global Defined In Module
+         -----  --------------------------------   ------------------------
+     0000E620  _EP2AUTOINLENH                     serial
+     0000E621  _EP2AUTOINLENL                     serial
+     0000E622  _EP4AUTOINLENH                     serial
+     0000E623  _EP4AUTOINLENL                     serial
+     0000E624  _EP6AUTOINLENH                     serial
+     0000E625  _EP6AUTOINLENL                     serial
+     0000E626  _EP8AUTOINLENH                     serial
+     0000E627  _EP8AUTOINLENL                     serial
+     0000E628  _ECCCFG                            serial
+     0000E629  _ECCRESET                          serial
+     0000E62A  _ECC1B0                            serial
+     0000E62B  _ECC1B1                            serial
+     0000E62C  _ECC1B2                            serial
+     0000E62D  _ECC2B0                            serial
+     0000E62E  _ECC2B1                            serial
+     0000E62F  _ECC2B2                            serial
+     0000E630  _EP2FIFOPFH                        serial
+     0000E631  _EP2FIFOPFL                        serial
+     0000E632  _EP4FIFOPFH                        serial
+     0000E633  _EP4FIFOPFL                        serial
+     0000E634  _EP6FIFOPFH                        serial
+     0000E635  _EP6FIFOPFL                        serial
+     0000E636  _EP8FIFOPFH                        serial
+     0000E637  _EP8FIFOPFL                        serial
+     0000E640  _EP2ISOINPKTS                      serial
+     0000E641  _EP4ISOINPKTS                      serial
+     0000E642  _EP6ISOINPKTS                      serial
+     0000E643  _EP8ISOINPKTS                      serial
+     0000E648  _INPKTEND                          serial
+     0000E649  _OUTPKTEND                         serial
+     0000E650  _EP2FIFOIE                         serial
+     0000E651  _EP2FIFOIRQ                        serial
+     0000E652  _EP4FIFOIE                         serial
+     0000E653  _EP4FIFOIRQ                        serial
+     0000E654  _EP6FIFOIE                         serial
+     0000E655  _EP6FIFOIRQ                        serial
+     0000E656  _EP8FIFOIE                         serial
+     0000E657  _EP8FIFOIRQ                        serial
+     0000E658  _IBNIE                             serial
+     0000E659  _IBNIRQ                            serial
+     0000E65A  _NAKIE                             serial
+     0000E65B  _NAKIRQ                            serial
+     0000E65C  _USBIE                             serial
+     0000E65D  _USBIRQ                            serial
+     0000E65E  _EPIE                              serial
+     0000E65F  _EPIRQ                             serial
+     0000E660  _GPIFIE                            serial
+     0000E661  _GPIFIRQ                           serial
+     0000E662  _USBERRIE                          serial
+     0000E663  _USBERRIRQ                         serial
+     0000E664  _ERRCNTLIM                         serial
+ASxxxx Linker V05.50.4-SDLD,  page 8.
+Hexadecimal  [32-Bits]
+
+Area                                    Addr        Size        Decimal Bytes (Attributes)
+--------------------------------        ----        ----        ------- ----- ------------
+.  .ABS.                            00000000    00000000 =           0. bytes (ABS,CON)
+
+         Value  Global                             Global Defined In Module
+         -----  --------------------------------   ------------------------
+     0000E665  _CLRERRCNT                         serial
+     0000E666  _INT2IVEC                          serial
+     0000E667  _INT4IVEC                          serial
+     0000E668  _INTSETUP                          serial
+     0000E670  _PORTACFG                          serial
+     0000E671  _PORTCCFG                          serial
+     0000E672  _PORTECFG                          serial
+     0000E678  _I2CS                              serial
+     0000E679  _I2DAT                             serial
+     0000E67A  _I2CTL                             serial
+     0000E67B  _XAUTODAT1                         serial
+     0000E67C  _XAUTODAT2                         serial
+     0000E67D  _UDMACRCH                          serial
+     0000E67E  _UDMACRCL                          serial
+     0000E67F  _UDMACRCQUAL                       serial
+     0000E680  _USBCS                             serial
+     0000E681  _SUSPEND                           serial
+     0000E682  _WAKEUPCS                          serial
+     0000E683  _TOGCTL                            serial
+     0000E684  _USBFRAMEH                         serial
+     0000E685  _USBFRAMEL                         serial
+     0000E686  _MICROFRAME                        serial
+     0000E687  _FNADDR                            serial
+     0000E68A  _EP0BCH                            serial
+     0000E68B  _EP0BCL                            serial
+     0000E68D  _EP1OUTBC                          serial
+     0000E68F  _EP1INBC                           serial
+     0000E690  _EP2BCH                            serial
+     0000E691  _EP2BCL                            serial
+     0000E694  _EP4BCH                            serial
+     0000E695  _EP4BCL                            serial
+     0000E698  _EP6BCH                            serial
+     0000E699  _EP6BCL                            serial
+     0000E69C  _EP8BCH                            serial
+     0000E69D  _EP8BCL                            serial
+     0000E6A0  _EP0CS                             serial
+     0000E6A1  _EP1OUTCS                          serial
+     0000E6A2  _EP1INCS                           serial
+     0000E6A3  _EP2CS                             serial
+     0000E6A4  _EP4CS                             serial
+     0000E6A5  _EP6CS                             serial
+     0000E6A6  _EP8CS                             serial
+     0000E6A7  _EP2FIFOFLGS                       serial
+     0000E6A8  _EP4FIFOFLGS                       serial
+     0000E6A9  _EP6FIFOFLGS                       serial
+     0000E6AA  _EP8FIFOFLGS                       serial
+     0000E6AB  _EP2FIFOBCH                        serial
+     0000E6AC  _EP2FIFOBCL                        serial
+     0000E6AD  _EP4FIFOBCH                        serial
+     0000E6AE  _EP4FIFOBCL                        serial
+     0000E6AF  _EP6FIFOBCH                        serial
+ASxxxx Linker V05.50.4-SDLD,  page 9.
+Hexadecimal  [32-Bits]
+
+Area                                    Addr        Size        Decimal Bytes (Attributes)
+--------------------------------        ----        ----        ------- ----- ------------
+.  .ABS.                            00000000    00000000 =           0. bytes (ABS,CON)
+
+         Value  Global                             Global Defined In Module
+         -----  --------------------------------   ------------------------
+     0000E6B0  _EP6FIFOBCL                        serial
+     0000E6B1  _EP8FIFOBCH                        serial
+     0000E6B2  _EP8FIFOBCL                        serial
+     0000E6B3  _SUDPTRH                           serial
+     0000E6B4  _SUDPTRL                           serial
+     0000E6B5  _SUDPTRCTL                         serial
+     0000E6B8  _SETUPDAT                          serial
+     0000E6C0  _GPIFWFSELECT                      serial
+     0000E6C1  _GPIFIDLECS                        serial
+     0000E6C2  _GPIFIDLECTL                       serial
+     0000E6C3  _GPIFCTLCFG                        serial
+     0000E6C4  _GPIFADRH                          serial
+     0000E6C5  _GPIFADRL                          serial
+     0000E6C6  _FLOWSTATE                         serial
+     0000E6C7  _FLOWLOGIC                         serial
+     0000E6C8  _FLOWEQ0CTL                        serial
+     0000E6C9  _FLOWEQ1CTL                        serial
+     0000E6CA  _FLOWHOLDOFF                       serial
+     0000E6CB  _FLOWSTB                           serial
+     0000E6CC  _FLOWSTBEDGE                       serial
+     0000E6CD  _FLOWSTBHPERIOD                    serial
+     0000E6CE  _GPIFTCB3                          serial
+     0000E6CF  _GPIFTCB2                          serial
+     0000E6D0  _GPIFTCB1                          serial
+     0000E6D1  _GPIFTCB0                          serial
+     0000E6D2  _EP2GPIFFLGSEL                     serial
+     0000E6D3  _EP2GPIFPFSTOP                     serial
+     0000E6D4  _EP2GPIFTRIG                       serial
+     0000E6DA  _EP4GPIFFLGSEL                     serial
+     0000E6DB  _EP4GPIFPFSTOP                     serial
+     0000E6DC  _EP4GPIFTRIG                       serial
+     0000E6E2  _EP6GPIFFLGSEL                     serial
+     0000E6E3  _EP6GPIFPFSTOP                     serial
+     0000E6E4  _EP6GPIFTRIG                       serial
+     0000E6EA  _EP8GPIFFLGSEL                     serial
+     0000E6EB  _EP8GPIFPFSTOP                     serial
+     0000E6EC  _EP8GPIFTRIG                       serial
+     0000E6F0  _XGPIFSGLDATH                      serial
+     0000E6F1  _XGPIFSGLDATLX                     serial
+     0000E6F2  _XGPIFSGLDATLNOX                   serial
+     0000E6F3  _GPIFREADYCFG                      serial
+     0000E6F4  _GPIFREADYSTAT                     serial
+     0000E6F5  _GPIFABORT                         serial
+     0000E740  _EP0BUF                            serial
+     0000E780  _EP1OUTBUF                         serial
+     0000E7C0  _EP1INBUF                          serial
+     0000F000  _EP2FIFOBUF                        serial
+     0000F400  _EP4FIFOBUF                        serial
+     0000F800  _EP6FIFOBUF                        serial
+     0000FC00  _EP8FIFOBUF                        serial
+
+ASxxxx Linker V05.50.4-SDLD,  page 10.
+Hexadecimal  [32-Bits]
+
+Area                                    Addr        Size        Decimal Bytes (Attributes)
+--------------------------------        ----        ----        ------- ----- ------------
+BSEG_BYTES                          00000020    00000001 =           1. bytes (REL,CON)
+
+         Value  Global                             Global Defined In Module
+         -----  --------------------------------   ------------------------
+ASxxxx Linker V05.50.4-SDLD,  page 11.
+Hexadecimal  [32-Bits]
+
+Area                                    Addr        Size        Decimal Bytes (Attributes)
+--------------------------------        ----        ----        ------- ----- ------------
+REG_BANK_0                          00000000    00000008 =           8. bytes (REL,OVR)
+
+         Value  Global                             Global Defined In Module
+         -----  --------------------------------   ------------------------
+ASxxxx Linker V05.50.4-SDLD,  page 12.
+Hexadecimal  [32-Bits]
+
+Area                                    Addr        Size        Decimal Bytes (Attributes)
+--------------------------------        ----        ----        ------- ----- ------------
+REG_BANK_1                          00000008    00000008 =           8. bytes (REL,OVR)
+
+         Value  Global                             Global Defined In Module
+         -----  --------------------------------   ------------------------
+ASxxxx Linker V05.50.4-SDLD,  page 13.
+Hexadecimal  [32-Bits]
+
+Area                                    Addr        Size        Decimal Bytes (Attributes)
+--------------------------------        ----        ----        ------- ----- ------------
+BIT_BANK                            00000021    00000001 =           1. bytes (REL,OVR)
+
+         Value  Global                             Global Defined In Module
+         -----  --------------------------------   ------------------------
+ASxxxx Linker V05.50.4-SDLD,  page 14.
+Hexadecimal  [32-Bits]
+
+Area                                    Addr        Size        Decimal Bytes (Attributes)
+--------------------------------        ----        ----        ------- ----- ------------
+DSEG                                00000000    00000080 =         128. bytes (REL,CON)
+
+         Value  Global                             Global Defined In Module
+         -----  --------------------------------   ------------------------
+     00000010  _bytes                             bulkloop
+     00000012  _icount                            bulkloop
+     00000013  _lcount                            bulkloop
+     00000017  _handle_get_interface_PARM_2       bulkloop
+     0000001A  _handle_set_interface_PARM_2       bulkloop
+     0000001B  _vprintf_PARM_2                    vprintf
+     00000023  _self_powered                      setupdat
+     00000024  _remote_wakeup_allowed             setupdat
+     00000025  _pDevConfig                        setupdat
+     00000027  _pOtherConfig                      setupdat
+     00000036  __print_format_PARM_2              printf_large
+     00000039  __print_format_PARM_3              printf_large
+     0000003C  __print_format_PARM_4              printf_large
+     00000054  _bp                                _bp
+
+ASxxxx Linker V05.50.4-SDLD,  page 15.
+Hexadecimal  [32-Bits]
+
+Area                                    Addr        Size        Decimal Bytes (Attributes)
+--------------------------------        ----        ----        ------- ----- ------------
+OSEG                                00000055    00000004 =           4. bytes (REL,OVR)
+
+         Value  Global                             Global Defined In Module
+         -----  --------------------------------   ------------------------
+     00000055  __divslong_PARM_2                  _divulong
+     00000055  __divulong_PARM_2                  _divulong
+     00000055  __gptrput_PARM_2                   _gptrput
+     00000055  __mulint_PARM_2                    _mulint
+     00000055  __mullong_PARM_2                   _mullong
+
+ASxxxx Linker V05.50.4-SDLD,  page 16.
+Hexadecimal  [32-Bits]
+
+Area                                    Addr        Size        Decimal Bytes (Attributes)
+--------------------------------        ----        ----        ------- ----- ------------
+ISEG                                00000059    00000006 =           6. bytes (REL,CON)
+
+         Value  Global                             Global Defined In Module
+         -----  --------------------------------   ------------------------
+ASxxxx Linker V05.50.4-SDLD,  page 17.
+Hexadecimal  [32-Bits]
+
+Area                                    Addr        Size        Decimal Bytes (Attributes)
+--------------------------------        ----        ----        ------- ----- ------------
+SSEG                                0000005F    000000A1 =         161. bytes (REL,OVR)
+
+         Value  Global                             Global Defined In Module
+         -----  --------------------------------   ------------------------
+     0000005F  __start__stack                     bulkloop
+
+ASxxxx Linker V05.50.4-SDLD,  page 18.
+Hexadecimal  [32-Bits]
+
+Area                                    Addr        Size        Decimal Bytes (Attributes)
+--------------------------------        ----        ----        ------- ----- ------------
+XISEG                               00003C00    00000002 =           2. bytes (REL,CON,XDATA)
+
+         Value  Global                             Global Defined In Module
+         -----  --------------------------------   ------------------------
+D:   00003C00  _sofct                             bulkloop
+
+ASxxxx Linker V05.50.4-SDLD,  page 19.
+Hexadecimal  [32-Bits]
+
+Area                                    Addr        Size        Decimal Bytes (Attributes)
+--------------------------------        ----        ----        ------- ----- ------------
+HOME                                00000000    000000C8 =         200. bytes (REL,CON,CODE)
+
+         Value  Global                             Global Defined In Module
+         -----  --------------------------------   ------------------------
+C:   00000058  sdcc_atomic_exchange_rollback_st   bulkloop
+C:   0000007F  sdcc_atomic_exchange_gptr_impl     bulkloop
+C:   0000007F  sdcc_atomic_exchange_rollback_en   bulkloop
+C:   0000008F  sdcc_atomic_compare_exchange_gpt   bulkloop
+C:   00000099  __sdcc_program_startup             bulkloop
+C:   0000009E  sdcc_atomic_maybe_rollback         
+ASxxxx Linker V05.50.4-SDLD,  page 20.
+Hexadecimal  [32-Bits]
+
+Area                                    Addr        Size        Decimal Bytes (Attributes)
+--------------------------------        ----        ----        ------- ----- ------------
+GSINIT0                             000000C8    00000003 =           3. bytes (REL,CON,CODE)
+
+         Value  Global                             Global Defined In Module
+         -----  --------------------------------   ------------------------
+C:   000000C8  __sdcc_gsinit_startup              
+
+ASxxxx Linker V05.50.4-SDLD,  page 21.
+Hexadecimal  [32-Bits]
+
+Area                                    Addr        Size        Decimal Bytes (Attributes)
+--------------------------------        ----        ----        ------- ----- ------------
+GSINIT2                             000000CB    0000000A =          10. bytes (REL,CON,CODE)
+
+         Value  Global                             Global Defined In Module
+         -----  --------------------------------   ------------------------
+ASxxxx Linker V05.50.4-SDLD,  page 22.
+Hexadecimal  [32-Bits]
+
+Area                                    Addr        Size        Decimal Bytes (Attributes)
+--------------------------------        ----        ----        ------- ----- ------------
+GSINIT3                             000000D5    00000022 =          34. bytes (REL,CON,CODE)
+
+         Value  Global                             Global Defined In Module
+         -----  --------------------------------   ------------------------
+C:   000000D5  __mcs51_genXINIT                   
+
+ASxxxx Linker V05.50.4-SDLD,  page 23.
+Hexadecimal  [32-Bits]
+
+Area                                    Addr        Size        Decimal Bytes (Attributes)
+--------------------------------        ----        ----        ------- ----- ------------
+GSINIT4                             000000F7    0000002A =          42. bytes (REL,CON,CODE)
+
+         Value  Global                             Global Defined In Module
+         -----  --------------------------------   ------------------------
+C:   000000F7  __mcs51_genRAMCLEAR                
+C:   000000FD  __mcs51_genXRAMCLEAR               
+
+ASxxxx Linker V05.50.4-SDLD,  page 24.
+Hexadecimal  [32-Bits]
+
+Area                                    Addr        Size        Decimal Bytes (Attributes)
+--------------------------------        ----        ----        ------- ----- ------------
+GSINIT                              00000121    00000012 =          18. bytes (REL,CON,CODE)
+
+         Value  Global                             Global Defined In Module
+         -----  --------------------------------   ------------------------
+ASxxxx Linker V05.50.4-SDLD,  page 25.
+Hexadecimal  [32-Bits]
+
+Area                                    Addr        Size        Decimal Bytes (Attributes)
+--------------------------------        ----        ----        ------- ----- ------------
+GSFINAL                             00000133    00000003 =           3. bytes (REL,CON,CODE)
+
+         Value  Global                             Global Defined In Module
+         -----  --------------------------------   ------------------------
+ASxxxx Linker V05.50.4-SDLD,  page 26.
+Hexadecimal  [32-Bits]
+
+Area                                    Addr        Size        Decimal Bytes (Attributes)
+--------------------------------        ----        ----        ------- ----- ------------
+CSEG                                00000136    000010C5 =        4293. bytes (REL,CON,CODE)
+
+         Value  Global                             Global Defined In Module
+         -----  --------------------------------   ------------------------
+C:   000001D7  _main                              bulkloop
+C:   000001FC  _handle_get_descriptor             bulkloop
+C:   00000200  _handle_vendorcommand              bulkloop
+C:   00000275  _handle_get_interface              bulkloop
+C:   000002AB  _handle_set_interface              bulkloop
+C:   00000346  _handle_get_configuration          bulkloop
+C:   0000034A  _handle_set_configuration          bulkloop
+C:   00000358  _sudav_isr                         bulkloop
+C:   00000370  _sof_isr                           bulkloop
+C:   000003BF  _usbreset_isr                      bulkloop
+C:   0000040C  _hispeed_isr                       bulkloop
+C:   00000459  _handle_setupdata                  setupdat
+C:   00000577  _ep_addr                           setupdat
+C:   000005CC  _handle_get_status                 setupdat
+C:   00000658  _handle_clear_feature              setupdat
+C:   000006C7  _handle_set_feature                setupdat
+C:   0000074B  _handle_hispeed                    setupdat
+C:   00000776  __handle_get_descriptor            setupdat
+C:   00000847  __gptrput                          _gptrput
+C:   00000862  _ep6_isr                           ep6_isr
+C:   00000863  _gpifdone_isr                      gpifdone_isr
+C:   00000864  _ep8_isr                           ep8_isr
+C:   00000865  _ep2ef_isr                         ep2ef_isr
+C:   00000866  _ep2ff_isr                         ep2ff_isr
+C:   00000867  _ep4ef_isr                         ep4ef_isr
+C:   00000868  _ep4ff_isr                         ep4ff_isr
+C:   00000869  _ep6ef_isr                         ep6ef_isr
+C:   0000086A  _ep6ff_isr                         ep6ff_isr
+C:   0000086B  _ep8ef_isr                         ep8ef_isr
+C:   0000086C  _ep8ff_isr                         ep8ff_isr
+C:   0000086D  _spare_isr                         spare_isr
+C:   0000086E  _ep2isoerr_isr                     ep2isoerr_isr
+C:   0000086F  _ep0in_isr                         ep0in_isr
+C:   00000870  _ep0out_isr                        ep0out_isr
+C:   00000871  _ep1in_isr                         ep1in_isr
+C:   00000872  _ep4isoerr_isr                     ep4isoerr_isr
+C:   00000873  _ep2pf_isr                         ep2pf_isr
+C:   00000874  _ep1out_isr                        ep1out_isr
+C:   00000875  _ep6isoerr_isr                     ep6isoerr_isr
+C:   00000876  _ep4pf_isr                         ep4pf_isr
+C:   00000877  _ep8isoerr_isr                     ep8isoerr_isr
+C:   00000878  _ep6pf_isr                         ep6pf_isr
+C:   00000879  _ep8pf_isr                         ep8pf_isr
+C:   00000889  _vprintf                           vprintf
+C:   000008A2  _printf                            vprintf
+C:   00000961  __print_format                     printf_large
+C:   00000FD8  _errlimit_isr                      errlimit_isr
+C:   00000FD9  _strlen                            strlen
+C:   00000FF1  __mulint                           _mulint
+C:   00000FF1  __mulint_dummy                     _mulint
+ASxxxx Linker V05.50.4-SDLD,  page 27.
+Hexadecimal  [32-Bits]
+
+Area                                    Addr        Size        Decimal Bytes (Attributes)
+--------------------------------        ----        ----        ------- ----- ------------
+CSEG                                00000136    000010C5 =        4293. bytes (REL,CON,CODE)
+
+         Value  Global                             Global Defined In Module
+         -----  --------------------------------   ------------------------
+C:   0000100E  __gptrget                          _gptrget
+C:   0000102A  _ep0ping_isr                       ep0ping_isr
+C:   0000102B  _ep0ack_isr                        ep0ack_isr
+C:   0000102C  _ep1ping_isr                       ep1ping_isr
+C:   0000102D  _ep2ping_isr                       ep2ping_isr
+C:   0000102E  _sutok_isr                         sutok_isr
+C:   0000102F  _ep4ping_isr                       ep4ping_isr
+C:   00001030  _ibn_isr                           ibn_isr
+C:   00001031  _ep6ping_isr                       ep6ping_isr
+C:   00001032  _ep8ping_isr                       ep8ping_isr
+C:   00001033  _suspend_isr                       suspend_isr
+C:   00001034  _gpifwf_isr                        gpifwf_isr
+C:   00001035  _ep2_isr                           ep2_isr
+C:   00001036  _ep4_isr                           ep4_isr
+C:   00001037  _sio0_init                         serial
+C:   000010E0  _getchar                           serial
+C:   000010EE  __transchar                        serial
+C:   000010F8  _putchar                           serial
+C:   00001124  __mullong                          _mullong
+C:   00001124  __mullong_dummy                    _mullong
+C:   00001192  __divulong                         _divulong
+C:   000011F7  ___sdcc_external_startup           _startup
+ASxxxx Linker V05.50.4-SDLD,  page 28.
+Hexadecimal  [32-Bits]
+
+Area                                    Addr        Size        Decimal Bytes (Attributes)
+--------------------------------        ----        ----        ------- ----- ------------
+CONST                               000011FB    00000068 =         104. bytes (REL,CON,CODE)
+
+         Value  Global                             Global Defined In Module
+         -----  --------------------------------   ------------------------
+ASxxxx Linker V05.50.4-SDLD,  page 29.
+Hexadecimal  [32-Bits]
+
+Area                                    Addr        Size        Decimal Bytes (Attributes)
+--------------------------------        ----        ----        ------- ----- ------------
+XINIT                               00001263    00000002 =           2. bytes (REL,CON,CODE)
+
+         Value  Global                             Global Defined In Module
+         -----  --------------------------------   ------------------------
+ASxxxx Linker V05.50.4-SDLD,  page 30.
+Hexadecimal  [32-Bits]
+
+Area                                    Addr        Size        Decimal Bytes (Attributes)
+--------------------------------        ----        ----        ------- ----- ------------
+DSCR_AREA                           00003E00    00000080 =         128. bytes (REL,CON,CODE)
+
+         Value  Global                             Global Defined In Module
+         -----  --------------------------------   ------------------------
+C:   00003E00  _dev_dscr                          DEV_DSCR
+C:   00003E12  _dev_qual_dscr                     DEV_DSCR
+C:   00003E1C  _highspd_dscr                      DEV_DSCR
+C:   00003E3C  _fullspd_dscr                      DEV_DSCR
+C:   00003E5C  _dev_strings                       DEV_DSCR
+C:   00003E7E  _dev_strings_end                   DEV_DSCR
+ASxxxx Linker V05.50.4-SDLD,  page 31.
+Hexadecimal  [32-Bits]
+
+Area                                    Addr        Size        Decimal Bytes (Attributes)
+--------------------------------        ----        ----        ------- ----- ------------
+INT2JT                              00003F00    000000B8 =         184. bytes (REL,CON,CODE)
+
+         Value  Global                             Global Defined In Module
+         -----  --------------------------------   ------------------------
+C:   00003F00  _gpif_isr                          INT2AV
+C:   00003F00  _usb_isr                           INT2AV
+
+ASxxxx Linker V05.50.4-SDLD,  page 32.
+
+Files Linked                              [ module(s) ]
+
+build/bulkloop.rel                        [  ]
+build/dscr.rel                            [  ]
+
+
+Libraries Linked                          [ object file ]
+
+/opt/homebrew/bin/../share/sdcc/lib/small/mcs51.lib
+                                          [ crtclear.rel ]
+../..//lib/fx2.lib                        [ setupdat.rel ]
+/opt/homebrew/bin/../share/sdcc/lib/small/mcs51.lib
+                                          [ crtxinit.rel ]
+/opt/homebrew/bin/../share/sdcc/lib/small/mcs51.lib
+                                          [ __sdcc_atomic_maybe_rollback.rel ]
+/opt/homebrew/bin/../share/sdcc/lib/small/libsdcc.lib
+                                          [ _gptrput.rel ]
+../..//lib/fx2.lib                        [ usbav.rel ]
+../..//lib/fx2.lib                        [ ep6_isr.rel ]
+../..//lib/fx2.lib                        [ gpifdone_isr.rel ]
+../..//lib/fx2.lib                        [ ep8_isr.rel ]
+../..//lib/fx2.lib                        [ ep2ef_isr.rel ]
+../..//lib/fx2.lib                        [ ep2ff_isr.rel ]
+/opt/homebrew/bin/../share/sdcc/lib/small/mcs51.lib
+                                          [ crtxclear.rel ]
+../..//lib/fx2.lib                        [ ep4ef_isr.rel ]
+../..//lib/fx2.lib                        [ ep4ff_isr.rel ]
+../..//lib/fx2.lib                        [ ep6ef_isr.rel ]
+../..//lib/fx2.lib                        [ ep6ff_isr.rel ]
+../..//lib/fx2.lib                        [ ep8ef_isr.rel ]
+../..//lib/fx2.lib                        [ ep8ff_isr.rel ]
+../..//lib/fx2.lib                        [ spare_isr.rel ]
+../..//lib/fx2.lib                        [ ep2isoerr_isr.rel ]
+../..//lib/fx2.lib                        [ ep0in_isr.rel ]
+../..//lib/fx2.lib                        [ ep0out_isr.rel ]
+../..//lib/fx2.lib                        [ ep1in_isr.rel ]
+../..//lib/fx2.lib                        [ ep4isoerr_isr.rel ]
+../..//lib/fx2.lib                        [ ep2pf_isr.rel ]
+../..//lib/fx2.lib                        [ ep1out_isr.rel ]
+../..//lib/fx2.lib                        [ ep6isoerr_isr.rel ]
+../..//lib/fx2.lib                        [ ep4pf_isr.rel ]
+../..//lib/fx2.lib                        [ ep8isoerr_isr.rel ]
+../..//lib/fx2.lib                        [ ep6pf_isr.rel ]
+../..//lib/fx2.lib                        [ ep8pf_isr.rel ]
+/opt/homebrew/bin/../share/sdcc/lib/small/libsdcc.lib
+                                          [ vprintf.rel ]
+/opt/homebrew/bin/../share/sdcc/lib/small/libsdcc.lib
+                                          [ printf_large.rel ]
+../..//lib/fx2.lib                        [ errlimit_isr.rel ]
+/opt/homebrew/bin/../share/sdcc/lib/small/libsdcc.lib
+                                          [ strlen.rel ]
+/opt/homebrew/bin/../share/sdcc/lib/small/libint.lib
+                                          [ _mulint.rel ]
+/opt/homebrew/bin/../share/sdcc/lib/small/mcs51.lib
+                                          [ crtstart.rel ]
+/opt/homebrew/bin/../share/sdcc/lib/small/libsdcc.lib
+                                          [ _gptrget.rel ]
+../..//lib/fx2.lib                        [ ep0ping_isr.rel ]
+../..//lib/fx2.lib                        [ ep0ack_isr.rel ]
+../..//lib/fx2.lib                        [ ep1ping_isr.rel ]
+../..//lib/fx2.lib                        [ ep2ping_isr.rel ]
+../..//lib/fx2.lib                        [ sutok_isr.rel ]
+../..//lib/fx2.lib                        [ ep4ping_isr.rel ]
+../..//lib/fx2.lib                        [ ibn_isr.rel ]
+../..//lib/fx2.lib                        [ ep6ping_isr.rel ]
+../..//lib/fx2.lib                        [ ep8ping_isr.rel ]
+../..//lib/fx2.lib                        [ suspend_isr.rel ]
+../..//lib/fx2.lib                        [ gpifwf_isr.rel ]
+../..//lib/fx2.lib                        [ ep2_isr.rel ]
+../..//lib/fx2.lib                        [ ep4_isr.rel ]
+../..//lib/fx2.lib                        [ serial.rel ]
+/opt/homebrew/bin/../share/sdcc/lib/small/liblong.lib
+                                          [ _mullong.rel ]
+/opt/homebrew/bin/../share/sdcc/lib/small/liblong.lib
+                                          [ _divulong.rel ]
+/opt/homebrew/bin/../share/sdcc/lib/small/libsdcc.lib
+                                          [ _startup.rel ]
+/opt/homebrew/bin/../share/sdcc/lib/small/libsdcc.lib
+                                          [ _bp.rel ]
+
+ASxxxx Linker V05.50.4-SDLD,  page 33.
+
+User Base Address Definitions
+
+HOME = 0x0000
+XSEG = 0x3c00
+PSEG = 0x3c00
+ISEG = 0x0000
+BSEG = 0x0000
+DSCR_AREA=0x3e00
+INT2JT=0x3f00
+
+

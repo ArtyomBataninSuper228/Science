@@ -1,0 +1,174 @@
+\documentclass[a4paper,14pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[russian]{babel} 
+\usepackage{graphicx} 
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{siunitx}% Для погрешностей
+\usepackage{float}
+\usepackage[colorlinks=true, linkcolor=blue]{hyperref}
+\usepackage{enumitem}
+\usepackage{longtable}
+%\documentclass[fleqn]{article}
+
+\renewcommand{\floatpagefraction}{0.99}
+\renewcommand{\topfraction}{0.99}      
+
+% Подключаем пакет для управления колонтитулами
+\usepackage{scrlayer-scrpage}
+\pagestyle{scrheadings}
+
+%\clearpagemainheadfoot % Очищаем стандартные колонтитулы
+\cfoot{\thepage}
+% Настраиваем верхний правый угол (Right Head)
+\rofoot{\includegraphics[width=2.5cm]{Mir_insignia.png}}
+% Вместо \rohead можно использовать:
+% \lehead (левый верхний), \rofoot (правый нижний), \lefoot (левый нижний)
+
+\title{ ЛАБОРАТОРНАЯ РАБОТА №4.2.
+
+
+Компенсационные методы измерений
+}
+
+
+\author{Батанин Артём Александрович}
+\date{\today}
+
+
+\begin{document}
+
+\maketitle
+
+\newpage
+\tableofcontents    
+\newpage            
+
+
+
+\section{Задание 1. Измерение сопротивления резисторов известного номинала.}
+
+\begin{table}[htbp]
+  \centering
+  \caption{Результаты измерений одинарным мостом}
+  \label{tab:tab0}
+  \begin{tabular}{|c|c|c|c|}
+    \hline
+    $R_{\text{Номинал}}$, Ом &  $R_{\text{Р4833}}$ & $R_{\text{Мультиметр}}$ & $\Delta R$, Ом  \\ \hline
+  300 & 313.34 & 313.6 & 0.3 \\ \hline
+  120к & 122.00к & 121.9 & 2.4к \\ \hline
+  1500 & 1500.2 & 1500 &  1.5 \\ \hline
+  5600 & 5683.9 & 5680 & 5.7 \\ \hline
+  \end{tabular}
+\end{table}
+
+
+
+\begin{table}[htbp]
+  \centering
+  \caption{Результаты измерений двойным мостом}
+  \label{tab:tab1}
+  \begin{tabular}{|c|c|c|c|}
+    \hline
+    $R_{\text{Номинал}}$, мОм &  $R_{\text{Р4833}}$ & Класс точности резистора & $\Delta R$, мОм  \\ \hline
+  10 & 9.819м & 0.2 & 0.1 \\ \hline
+  1000 & 998.64 & 0.1 & 2 \\ \hline
+  \end{tabular}
+\end{table}
+
+\section{Задание 2. Измерение температуры при помощи медной катушки}
+
+Сопротивление катушки при комнатной температуре: $732.01 \pm 0.73$
+В холодной воде (0° согласно спиртовому термометру) сопротивление катушки составило $663.6 \pm 0.7$
+Температура в комнате была получени исходя из линейной зависимости сопротивления меди от температуры:
+
+\begin{equation}
+\begin{aligned}
+R(T) &= R_0(1 + \alpha\cdot (T - T_0))  \\
+T-T_0 &= \frac{\frac{R(T)}{R_0} - 1}{\alpha}\\
+T &= \frac{\frac{R(T)}{R_0} - 1}{\alpha} + T_0\\
+\text{ Где } \alpha &= 4.3\cdot10^{-3} \\
+T &= \num{24.47 \pm 0.04} \textbf{ °C}
+\end{aligned}
+\end{equation}
+
+Температура в комнате по спиртовому градуснику: 26°C.
+
+
+\section{Задание 3. Измерение удельного сопротивления меди}
+  Измерения диаметра и сопротивления проволоки приведены в табл № \ref{tab:tab2} \ref{tab:tab3}.
+
+
+\begin{table}[htbp]
+  \centering
+  \caption{Измерения диаметра провода}
+  \label{tab:tab2}
+  \begin{tabular}{|c|c|}
+    \hline
+    L, cм &  D, мм  \\ \hline
+48 & 2.08 \\ \hline
+45 & 2.19 \\ \hline
+40 & 2.1 \\ \hline
+35 & 2.02 \\ \hline
+30 & 1.96 \\ \hline
+25 & 2.02 \\ \hline
+20 & 1.99 \\ \hline
+15 & 1.98 \\ \hline
+13 & 2.08 \\ \hline
+10 & 2.08 \\ \hline
+  \end{tabular}
+\end{table}
+
+
+
+
+\begin{table}[htbp]
+  \centering
+  \caption{Измерения сопротивления провода}
+  \label{tab:tab3}
+  \begin{tabular}{|c|c|c|}
+    \hline
+    L, cм &  R, мОм & $\Delta R$, мОм  \\ \hline
+5 & 0.287 & 0.014 \\ \hline
+10 & 0.575 & 0.029 \\ \hline
+15 & 0.859 & 0.043 \\ \hline
+20 & 1.139 & 0.011 \\ \hline
+25 & 1.423 & 0.014 \\ \hline
+30 & 1.704 & 0.017 \\ \hline
+35 & 1.993 & 0.02 \\ \hline
+  \end{tabular}
+\end{table}
+
+Средний диаметр проволоки получился $2.05\pm 0.07 \pm 0.02$ мм где первой указана статистическая неопределённость а второй систематическая
+неопределённость штангенциркуля.
+
+Далее была получена зависимость сопротивления проволоки от её длины. Измеренные значения сопротивления представлены в табл. \ref{tab:tab3}.
+
+$R = L\cdot K$
+
+Коэффициент K был получен методом наименьших квадратов.
+
+$K = \num{5.692 \pm 0.014} \cdot 10^{-3} \frac{\textbf{Ом}}{\textbf{М}}$
+
+Далее было рассчитано удельное сопротивление меди:
+\begin{equation}
+\begin{aligned}
+&\rho_{\textbf{уд}} = \frac{R\cdot S}{L}\\
+&\rho_{\textbf{уд}} = K\cdot S \\
+&\rho_{\textbf{уд}} = K\cdot \frac{\pi D^2}{4} \\
+&\left(\frac{\Delta \rho}{\rho}\right)^2 = \left(\frac{\Delta K}{K}\right)^2 + \left(\frac{\Delta S}{S}\right)^2\\
+&\left(\frac{\Delta \rho}{\rho}\right)^2 = \left(\frac{\Delta K}{K}\right)^2 + \left(\frac{2\Delta D}{D}\right)^2\\
+&\Delta \rho = \rho\sqrt{\left(\frac{\Delta K}{K}\right)^2 + 4\left(\frac{\Delta D}{D}\right)^2}\\
+&\rho_{\textbf{уд}} = \num{1.872\pm0.019}\cdot 10^{-8}\textbf{ Ом}\cdot\textbf{м} \\
+\end{aligned}
+\end{equation}
+
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=1\linewidth]{resistance.png}
+\caption{Зависимость сопротивления от длины проволоки}
+\label{fig:R}
+\end{figure}
+
+\end{document}

@@ -7,7 +7,7 @@ import math
 import numpy
 from matplotlib import pyplot as plt
 import torch
-
+np = numpy
 e = math.e
 
 m = []
@@ -453,46 +453,46 @@ def new_backward_step(sys, f, dt):
 
 def div(f, x, dx):
     res = numpy.zeros(x.shape)
-    dx = 1
+    #dx = 1
     for i in range(x.shape[0]):
         x[i] -= dx
-        ax = x.copy()
-        a = numpy.linalg.norm(f(x))
+        #ax = x.copy()
+        a = f(x)
         x[i] += 2*dx
-        b = numpy.linalg.norm(f(x))
-        xb = x.copy()
+        b = f(x)
+        #xb = x.copy()
         x[i] -= dx
-        print(ax-xb, b-a, ax)
+
         res[i] = (b-a)/(2*dx)
     return res
 
 
 
-def get_min_Xi_2(Xi_2, dot, dx, end = 16):
-    dXi_2 = lambda x: div(Xi_2, dot, dx)
-    ddXi_2 = lambda x: div(dXi_2, dot, dx)
+def get_min(Xi_2, dot, dx, end = 16):
+    dXi_2 = lambda x: div(Xi_2, x, dx/10)
+    ddXi_2 = lambda x: div(dXi_2, x, dx/10)
     k = 1
-    mn = 10**10
-    print(ddXi_2(dot*2), dXi_2(numpy.array([0,0])))
-    time.sleep(1000)
-
+    mn = Xi_2(dot)
     while k < 2**end:
-        ddot = dXi_2(dot)/ddXi_2(dot)/k
-        new_m = numpy.linalg.norm(dXi_2(dot + ddot))
-        if new_m < mn and new_m != 0:
+        dd = ddXi_2(dot)
+        d = dXi_2(dot)
+        if dd == 0 and d != 0:
+            ddot = -Xi_2(dot) / d / k
+        elif dd!= 0:
+            ddot = -d/dd/k
+        else:
+            ddot = 0
+        new_m = numpy.linalg.norm(Xi_2(dot + ddot))
+        if new_m < mn:
             mn = new_m
             dot += ddot
         else:
             k *=2
+    return [dot, 1/sqrt(2*np.linalg.norm(ddXi_2(dot)))]
 
 
 
-    return dot
 
-
-
-def normal_disp(x, m, sigma):
-    return 1/((2*pi)**0.5 * sigma) * exp(-1/2*(((x-m))/sigma)**2)
 
 
 def split_to_columns(M, n = 20):
@@ -515,3 +515,6 @@ def split_to_columns(M, n = 20):
 
 def poison(n, l):
     return l**n/factorial(n)*e**(-l)
+
+def normal_disp(x, m, sigma):
+    return 1/((2*pi)**0.5 * sigma) * exp(-1/2*(((x-m))/sigma)**2)

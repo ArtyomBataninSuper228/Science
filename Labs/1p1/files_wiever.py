@@ -24,12 +24,12 @@ def process(name):
     mn = min(M)
     mx = max(M)
     columns = split_to_columns(M, n, dX)
-    print(columns, len(columns), n)
+    #print(columns, len(columns), n)
     #columns = array(columns, dtype=int32)
     if max(m) < 30:
-        f = lambda x: ((len(M)) * (mx - mn) / n)*poison(int(mn + dX*x), m)
+        f = lambda x: ((len(M)) * dX)*poison(int(mn + dX*x), m)
     else :
-        f = lambda x: ((len(M)) * (mx - mn) / n)*normal_disp(int(mn + dX*x), m, m**0.5)
+        f = lambda x: ((len(M)) * dX)*normal_disp(int(mn + dX*x), m, m**0.5)
     xi = get_xi_square(columns, f)
 
     f = open(name + ".txt", mode="w")
@@ -42,7 +42,7 @@ def process(name):
 
     for i in range(n):
         dx.append(int(round(mn + dX * i)))
-    print(len(dx), dx)
+    #print(len(dx), dx)
     maxx = max(dx)
     plt.bar(dx, columns, dX*0.8)
 
@@ -81,8 +81,8 @@ def process(name):
     plt.savefig(name + ".png", dpi=600)
     plt.close()
     print(name, n, dX * 0.8)
-    print()
-    print()
+    #print()
+    #print()
 
 
 
