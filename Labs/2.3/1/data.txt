@@ -1,4 +1,3 @@
-
 termistor 61500Ohm
 R1 1773 Ohm
 R2 2.706Ohm
