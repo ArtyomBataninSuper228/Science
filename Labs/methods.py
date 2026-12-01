@@ -4,6 +4,10 @@ from scipy import stats
 from matplotlib import pyplot as plt
 from math import *
 
+def mround(x, k):
+    #print(type(float(x)))
+    return round(float(x), int(k))
+
 def split_to_columns(M, n = 20, step = None):
     M = copy.copy(M)
     M.sort()# сортировка массива в порядок элементов по возрастанию
@@ -82,5 +86,62 @@ if __name__ == '__main__':
     print("bin", bin(times))
     print("Hex for Verilog:", f"512'h{times:0128x}")
 
+import os
 
+from integral import *
+def analys(filename):
+    f = open(filename, 'r')
+    data = dict()
+    for i in range(4):
+        continue
+        print()
+    #print(filename)
+    for i in range(4):
+        key, val = f.readline().split(":")
+        data[key] = val[:-1]
+    m = []
+    m2 = [None]
+    for i in range(5):
+        m.append(float(f.readline()))
+    lines = f.readlines()
+    if len(lines) > 5:
+        m2 = []
+        for i in range(1, len(lines)):
+            m2.append(float(lines[i]))
+    try:
+        data["fs"] = int(data["fs"])
+        data["is fs"] = True
+    except Exception as e:
+        data["is fs"] = False
+        pass
+    for i in data.keys():
+        continue
+        print(i, ": ", data[i])
+    error = "Не определено"
+    if data["is fs"]:
+        if data["fs"] == 0:
+            error = "Не определено"
+        else:
+            error = f"{median(m)/data["fs"]/4096*100}"
+    #print(fr"median: {median(m)}, sigma: {dispersion(m)**0.5}, +- {(dispersion(m)/(len(m)-1))**0.5}")
+    k = 6 - round(math.log(median(m), 10))
+    try:
+        error = mround(error, k)
+    except Exception as e:
+        pass
+    print(fr" {data["label"]} & {mround(median(m), k)} & {mround(dispersion(m) ** 0.5, k)} & {mround((dispersion(m) / (len(m) - 1)) ** 0.5, k)} & {error} \\ \hline")
+    if(len(lines) > 5):
+        print(
+            fr" {data["label"]} & {mround(median(m2), k)} & {mround(dispersion(m2) ** 0.5, k)} & {mround((dispersion(m2) / (len(m2) - 1)) ** 0.5, k)} & {error} \\ \hline")
+    #    print(fr"median: {median(m2)}, sigma: {dispersion(m2)**0.5}, +- {(dispersion(m2) / (len(m2) - 1)) ** 0.5}")
+
+
+def do():
+    for i in sorted(os.listdir(".")):
+        try:
+            analys(i)
+        except ValueError as e:
+            pass
+if __name__ == "__main__":
+    do()
 

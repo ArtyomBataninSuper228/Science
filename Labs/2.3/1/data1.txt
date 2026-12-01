@@ -1,0 +1,9 @@
+label:termistor
+additional: None
+type:R
+fs:20
+61.6
+61.5
+61.6
+61.5
+61.6

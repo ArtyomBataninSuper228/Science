@@ -1,5 +1,5 @@
 label:R2
-additional: R_0=1800
+additional: R_0 = 1800
 type:R
 fs:60
 1772

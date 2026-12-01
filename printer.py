@@ -3,7 +3,7 @@ from pathlib import Path
 import fitz  # PyMuPDF
 from PIL import Image, ImageEnhance
 
-def convert_to_1bit_tiff(input_path: str, dpi: int = 600, contrast: float = 1.15):
+def convert_to_1bit_tiff(input_path: str, dpi: int = 600, contrast: float = 1.15, k = 2):
     path = Path(input_path)
     out_dir = path.parent / f"{path.stem}_print600"
     out_dir.mkdir(exist_ok=True)
@@ -25,6 +25,7 @@ def convert_to_1bit_tiff(input_path: str, dpi: int = 600, contrast: float = 1.15
         # Слегка поднимаем контраст, чтобы на бумаге картинка не выглядела бледной
         if contrast != 1.0:
             img = ImageEnhance.Contrast(img).enhance(contrast)
+            img = img.resize((img.size[0]*k, img.size[1]*k))
 
         # Дизеринг Флойда-Стейнберга в честный 1-битный ч/б (mode '1')
         bw_img = img.convert("1", dither=Image.Dither.FLOYDSTEINBERG)
@@ -43,4 +44,4 @@ if __name__ == "__main__":
         print("Использование: python dither_print.py file.pdf")
     else:
         #f = "Labs/7/1/G.png"
-        convert_to_1bit_tiff(sys.argv[1])
+        convert_to_1bit_tiff(sys.argv[1], dpi = 600, k = 4)

@@ -1,5 +1,5 @@
 label:R4
-additional: None
+additional: R_0 = 2700
 type:R
 fs:90
 2709
