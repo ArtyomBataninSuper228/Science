@@ -65,12 +65,11 @@
 \end{titlepage}
 
 
-\pagestyle{scrheadings}
+%\pagestyle{scrheadings}
 
 %\clearpagemainheadfoot % Очищаем стандартные колонтитулы
-\cfoot{\thepage}
-% Настраиваем верхний правый угол (Right Head)
-\rofoot{\includegraphics[width=2.5cm]{Mir_insignia.png}}
+%\cfoot{\thepage}
+%\rofoot{\includegraphics[width=2.5cm]{Mir_insignia.png}}
 % Вместо \rohead можно использовать:
 % \lehead (левый верхний), \rofoot (правый нижний), \lefoot (левый нижний)
 
@@ -91,7 +90,7 @@
 
 
 
-\section{Теоретическое описание}
+\section{Теоретическая модель}
  $ ^{239}Pu$ распадается на $^4\alpha^{++}$ и $^{235}U$. Ядра плутония распадаются независимо друг от друга: распад одного ядра не может повлиять на другое т.к.
 при распаде выделяется только альфа частица которая не может проникнуть свкозь электронную оболочку атома к ядру.
 
@@ -138,6 +137,12 @@ P_n = \frac{\lambda^n}{n!}e^{-\lambda}
 стремится к нормальному распределению.
 Также это следует из центральной предельной теоремы - сумма независимых случайных величин имеет расапределение близкое к нормальному.
 
+\begin{equation}
+\begin{aligned}
+P(x) = \frac{1}{\sigma\sqrt{2\pi}}e^{-\frac{(x-\mu)^2}{2\sigma^2}}
+ \label{eq:normal}
+ \end{aligned}
+\end{equation}
 
 \begin{figure}[H]
 \centering
@@ -162,12 +167,49 @@ P_n = \frac{\lambda^n}{n!}e^{-\lambda}
 
 \section{Оценка неопределённости измерений}
 
+
 \subsection{Оценка систематической неопределенности}
 Внутри ФЭУ электроны из-за теплового движения могут вылетать под действием электрического поля (темновой ток).
 Для нивелирования влияния темнового тока на результаты измерений был выбран порог энергии для регистрации $\alpha$-частицы.
 Также внутри детектора могут присутствовать быстрораспадающиеся радиоактивные изотопы которые в небольших количествах содержатся в пыли.
-Для оценки неопределённости, вызванной темновым током были проведены
-измерения без образца в детекторе.
+Были проведены измерения при напряжениях от 1.2 до 2.5кВ с целью определения оптимального значения.
+
+
+\begin{table}[htbp]
+  \centering
+  \caption{ФЭУ при разных напряжениях питания}
+  \label{tab:darktab}
+  \begin{tabular}{|c|c|c|c|c|}
+    \hline
+    Напряжение на ФЭУ, кВ & Кол-во событий с образцом & СКО с образцом & без образца  & СКО без образца   \\ \hline
+1.2 & 0.02 & 0.14 & 0.04 & 0.21 \\ \hline
+1.3 & 82.67 & 9.31 & 0.02 & 0.15 \\ \hline
+1.4 & 529.0 & 26.07 & 0.02 & 0.13 \\ \hline
+1.5 & 613.65 & 23.45 & 0.02 & 0.14 \\ \hline
+1.6 & 596.3 & 23.89 & 0.29 & 0.53 \\ \hline
+1.7 & 621.86 & 23.3 & 0.2 & 0.43 \\ \hline
+1.8 & 752.84 & 25.47 & 0.73 & 1.09 \\ \hline
+1.9 & 1115.21 & 36.73 & 3.04 & 1.8 \\ \hline
+2.0 & 2488.25 & 54.7 & 15.82 & 3.38 \\ \hline
+2.1 & 6775.77 & 500.9 & 110.63 & 11.6 \\ \hline
+2.2 & 13921.2 & 1060.7 & 474.72 & 46.44 \\ \hline
+2.4 & 15167.21 & 926.78 & 2290.84 & 195.05 \\ \hline
+2.5 & 20671.26 & 2504.52 & 5448.87 & 452.89 \\ \hline
+
+  \end{tabular}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.7\linewidth]{dark.png}
+\caption{Темновой ток}
+\label{fig:feu}
+\end{figure}
+
+На представленом графике видно "плато" от 1.4 до 1.8 кВ. Оно возникает когда напряжение надостаточно для самопроизвольно вылета электронов из пластин ФЭУ, но
+достаточно для регистрации $\alpha$-частицы. Было выбрано напряжение 1.6кВ, при котором были проведены все дальнейшие измерения.
+
+Для оценки неопределённости, вызванной темновым током были проведены измерения с образцом и без него в детекторе.
 
 \begin{figure}[H]
 \centering
@@ -179,7 +221,9 @@ P_n = \frac{\lambda^n}{n!}e^{-\lambda}
 Без образца детектор регистрировал в среднем 1 $\pm$ 0.07 $\alpha$-частицу в секунду. Значит вклад теневого тока и внешней среды на
 результаты измерений в среднем 1 распад в секунду, а статистическое влияние фона на измерения (без учета сдвига на 1 расп/сек) составляет $\pm$ 0.07.
 
-Также на результаты измерений влияет геометрия детектора - он может не регистрировать не все частицы, вылетающие из образца.
+Также на результаты измерений влияет геометрия детектора - он может регистрировать частицы вылетающие только под некоторым углом к образцу, что вызывает
+систематическую неопределённость. В действительное число распадов может быть в k раз больше измеренного, где 1 < k < 2. Эта неопределённость не рассматривается в работе
+т.к.
 
 
 \subsection{Оценка соответствия измеренного распределения и теоретического}
@@ -205,6 +249,14 @@ P_n = \frac{\lambda^n}{n!}e^{-\lambda}
 количества выборок и доверительной вероятности. Новый доверительный интервал выражается через коэффициенты Стьюдента ($t_{n, P}$), значение которых представлено в таблице \ref{fig:student}.
 Тогда оценка x принадлежит интервалу  $\tilde{x} \pm  t_{t, P}\cdot\tilde{\sigma}$ с вероятностью P.
 
+\begin{equation}
+\begin{aligned}
+\tilde{x} &= \frac{\sum_{i=0}^n x_i}{n}    \\
+\tilde{\sigma} &= \sqrt{\frac{\sum_{i = 0}^n (x_i - \tilde{x})}{n(n-1)}}
+ \label{eq:tilde}
+ \end{aligned}
+\end{equation}
+
 \begin{figure}[H]
 \centering
 \includegraphics[width=0.8\linewidth]{student.png}
@@ -217,8 +269,6 @@ P_n = \frac{\lambda^n}{n!}e^{-\lambda}
 
 \section {Проведение измерений}
 Результаты приведены в \autoref{tab:tab1}.
-На основании
-
 
 
 
@@ -243,14 +293,44 @@ P_n = \frac{\lambda^n}{n!}e^{-\lambda}
 \end{figure}
 
 
+Зависимость СКО и среднего от числа измерений при разном времени экспозиции:
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.49\linewidth]{analys_10.png}
+\includegraphics[width=0.49\linewidth]{a_sigma_10.png}
+\caption{Колебания среднего и СКО при $\delta t = 10$мс}
+\label{fig:analys10}
+\end{figure}
 
 
+
+
+
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.49\linewidth]{analys_500.png}
+\includegraphics[width=0.49\linewidth]{a_sigma_500.png}
+\caption{Колебания среднего и СКО при $\delta t = 500$мс}
+\label{fig:analys500}
+\end{figure}
+
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.49\linewidth]{analys_1000.png}
+\includegraphics[width=0.49\linewidth]{a_sigma_1000.png}
+\caption{Колебания среднего и СКО при $\delta t = 1000$мс}
+\label{fig:analys1000}
+\end{figure}
 
 
 
 \section{Результаты измерений}
 
-
+Измеренная активность образца получилась $\num{2968.7\pm 4.4}$ с доверительной вероятностью P = 0.99. Эта оценка получена на основе эксперимента с временем экспозиции 500мс
+и 2000 выборками.
 
 \begin{table}[htbp]
   \centering
@@ -258,7 +338,7 @@ P_n = \frac{\lambda^n}{n!}e^{-\lambda}
   \label{tab:tab1}
   \begin{tabular}{|c|c|c|c|c|c|}
     \hline
-    Время экспозиции, мс & Кол-во выборок & $\bar{n}$ & $\sigma$ & Кол-во бинов & $\chi ^2$, $\%$   \\ \hline
+    Время экспозиции, мс & Кол-во выборок & $\bar{n}$ & $\sigma$ & Кол-во бинов & $\chi ^2$   \\ \hline
 10 & 10 & 29.5 & 4.6 & 6 & 5.19 \\ \hline
 10 & 50 & 28.3 & 5.8 & 7 & 102.94 \\ \hline
 10 & 250 & 28.8 & 5.2 & 14 & 30.1 \\ \hline
@@ -269,9 +349,9 @@ P_n = \frac{\lambda^n}{n!}e^{-\lambda}
 250 & 10 & 751.8 & 22.7 & 6 & 3.46 \\ \hline
 500 & 10 & 1438.5 & 42.8 & 5 & 2.32 \\ \hline
 500 & 2000 & 1484.9 & 37.5 & 48 & 37.45 \\ \hline
-1000 & 20 & 1.5 & 1.1 & 4 & 15.54 \\ \hline
+1000 (без обр.) & 20 & 1.5 & 1.1 & 4 & 15.54 \\ \hline
 1000 & 20 & 2894.6 & 62.1 & 6 & 16.07 \\ \hline
-1000 & 200 & 1.0 & 1.0 & 4 & 104.69 \\ \hline
+1000 (без обр.) & 200 & 1.0 & 1.0 & 4 & 104.69 \\ \hline
 1000 & 200 & 2916.1 & 50.6 & 14 & 13.04 \\ \hline
 
   \end{tabular}
@@ -281,22 +361,14 @@ P_n = \frac{\lambda^n}{n!}e^{-\lambda}
 
 \begin{figure}[H]
 \centering
-\includegraphics[width=0.5\linewidth]{QR.png}
-\caption{Ссылка на исходные данные измерений}
-\label{fig:QR}
-\end{figure}
-
-
-\begin{figure}[H]
-\centering
-\includegraphics[width=0.5\linewidth]{dt10_n10.png}
+\includegraphics[width=0.7\linewidth]{dt10_n10.png}
 \caption{10 выборок по 10 мс}
 \label{fig:dt10n10}
 \end{figure}
 
 \begin{figure}[H]
 \centering
-\includegraphics[width=0.5\linewidth]{dt10_n1000.png}
+\includegraphics[width=0.7\linewidth]{dt10_n1000.png}
 \caption{1000 выборок по 10 мс}
 \label{fig:dt10n10000}
 \end{figure}
@@ -305,7 +377,7 @@ P_n = \frac{\lambda^n}{n!}e^{-\lambda}
 
 \begin{figure}[H]
 \centering
-\includegraphics[width=0.5\linewidth]{dt500_n10.png}
+\includegraphics[width=0.7\linewidth]{dt500_n10.png}
 \caption{10 выборок по 500 мс}
 \label{fig:dt500n10}
 \end{figure}
@@ -313,7 +385,7 @@ P_n = \frac{\lambda^n}{n!}e^{-\lambda}
 
 \begin{figure}[H]
 \centering
-\includegraphics[width=0.5\linewidth]{dt500_n2000.png}
+\includegraphics[width=0.7\linewidth]{dt500_n2000.png}
 \caption{2000 выборок по 500 мс}
 \label{fig:dt500n2000}
 \end{figure}
