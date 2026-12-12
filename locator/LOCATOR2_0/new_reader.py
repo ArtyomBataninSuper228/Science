@@ -40,7 +40,7 @@ for alt in range(3):
 
 if ep_in is None:
     sys.exit("Критическая ошибка: в дескрипторах устройства вообще нет Bulk-точки 0x86!")
-
+print(ep_in)
 # Захватываем интерфейс
 try:
     usb.util.claim_interface(dev, 0)
@@ -57,7 +57,7 @@ try:
     while 1:
         t1 = time.time()
         try:
-            while 1:
+            for i in range(20):
                 data = ep_in.read(512, timeout=2000)
                 total_data.extend(data)
         except:

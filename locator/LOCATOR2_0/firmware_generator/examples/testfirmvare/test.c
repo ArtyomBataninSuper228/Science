@@ -71,10 +71,10 @@ static void Initialize(void){
 
 
     // only valid endpoints are 2/6
-    IFCONFIG = 0xEB; //11101011 #int_clock, 48mhz, clk_out, invert, sync, slavefifo(1 1)
+    IFCONFIG = 0xE3; //11100011 #int_clock, 48mhz, clk_out, invert, sync, byte2????, slavefifo(1 1)
     EP2CFG = 0xA2; // 10100010 #valid, out (to fx2lp), 10 - bulk, 512byte buffer, always 0, double buffer
     SYNCDELAY;
-    EP6CFG = 0xE2; // 11100010 -||- from fx2lp to hosr
+    EP6CFG = 0xE2; // 11100010 -||- from fx2lp to host
     SYNCDELAY;
     EP1INCFG &= ~bmVALID;
     SYNCDELAY;
